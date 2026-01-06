@@ -1,0 +1,20 @@
+[tool.poetry]
+name = "rsa"
+version = "1.0.0"
+description = "Python library for secure RSA encryption and advanced modular arithmetic, featuring automated key management and modern software engineering standards."
+authors = ["Ibinarriaga8"]
+license = "MIT"
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.11"
+
+
+[tool.poetry.group.dev.dependencies]
+ruff = "^0.14.10"
+pytest = "^9.0.2"
+pytest-cov = "^7.0.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

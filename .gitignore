@@ -1,0 +1,39 @@
+# --- Security & Private Keys ---
+# Strictly ignore generated user keys to prevent accidental leaks
+users/priv_*.txt
+users/pub_*.txt
+
+# --- Python & Environment ---
+# Ignore the local virtual environment created by Poetry
+.venv/
+venv/
+ENV/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- IDEs & Editors ---
+# Visual Studio Code settings
+.vscode/
+# PyCharm settings
+.idea/
+
+# --- Testing & Coverage ---
+# Ignore pytest cache and coverage reports
+.pytest_cache/
+.coverage
+htmlcov/
+nosetests.xml
+coverage.xml
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db
+
+# Poetry
+poetry.lock
+
+# --- Logs ---
+users/
